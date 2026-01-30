@@ -9,12 +9,17 @@ public class Main {
         System.out.println("Converts Fahrenheit to Celsius");
 
         double fahrenheit = 77;
-        double celsius = convFahrenheitToCelsius(fahrenheit);
+        System.out.println(fahrenheit + " F = " + convFahrenheitToCelsius(fahrenheit) + " C");
 
-        System.out.println(fahrenheit + " F = " + celsius + " C");
+        double celsius = 25;
+        System.out.println(celsius + " C = " + convCelsiusToFahrenheit(celsius) + " F");
     }
 
     private static double convFahrenheitToCelsius(double fahrenheit) {
         return (fahrenheit - OFFSET) / FACTOR;
+    }
+
+    private static double convCelsiusToFahrenheit(double celsius) {
+        return celsius * FACTOR + OFFSET;
     }
 }
